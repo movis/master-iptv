@@ -1,221 +1,649 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/BNT1.png" group-title="┃BG┃ BULGARIA",┃BG┃ BNT 1 HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228737&extension=ts&play_token=90wfwEH7jZ
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Logo_of_BNT_2_(2018-).svg.png" group-title="┃BG┃ BULGARIA",┃BG┃ BNT 2 HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228736&extension=ts&play_token=xoS822XkAS
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Logo_of_BNT_3_(2018-).svg.png" group-title="┃BG┃ BULGARIA",┃BG┃ BNT 3 HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228735&extension=ts&play_token=PQdOosQo8T
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Logo_of_BNT_4_(2018-).svg.png" group-title="┃BG┃ BULGARIA",┃BG┃ BNT 4 HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228734&extension=ts&play_token=jxRXa47MaK
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/BTV_Bulgaria_logo.svg%20(1).png" group-title="┃BG┃ BULGARIA",┃BG┃ BTV 1 HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228733&extension=ts&play_token=DYVG5KwYHw
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Bulgaria_24_TV.png" group-title="┃BG┃ BULGARIA",┃BG┃ BULGARIA 24
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228731&extension=ts&play_token=0P7FvcEDsa
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Bulgaria_On_Air_TV_logo.svg.png" group-title="┃BG┃ BULGARIA",┃BG┃ BULGARIA ON AIR
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228730&extension=ts&play_token=fe98amxmcR
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Bloomberg_TV_Bulgaria.png" group-title="┃BG┃ BULGARIA",┃BG┃ BLOOMBERG
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228729&extension=ts&play_token=UFL9W942xc
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/skat.png" group-title="┃BG┃ BULGARIA",┃BG┃ SKAT
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228728&extension=ts&play_token=X0JF0Pdils
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/max-sport-1-logo%20(1).png" group-title="┃BG┃ BULGARIA",┃BG┃ MAX SPORT 1 HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228727&extension=ts&play_token=ae8ohkiLoK
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/maxsport2.png" group-title="┃BG┃ BULGARIA",┃BG┃ MAX SPORT 2 HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228726&extension=ts&play_token=6u4eXZcecn
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Max-sport-3.-logo.png" group-title="┃BG┃ BULGARIA",┃BG┃ MAX SPORT 3 HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228725&extension=ts&play_token=btSQrMl8fX
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/maxsport4.png" group-title="┃BG┃ BULGARIA",┃BG┃ MAX SPORT 4 HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228724&extension=ts&play_token=uRpmRQf6ad
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Diema-Sport-2.png" group-title="┃BG┃ BULGARIA",┃BG┃ DIEMA SPORT 1 HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228723&extension=ts&play_token=mrzH5LuxN1
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Diema-Sport-2.png" group-title="┃BG┃ BULGARIA",┃BG┃ DIEMA SPORT 2 HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228722&extension=ts&play_token=8x6vrH3bW3
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Diema-Sport-2.png" group-title="┃BG┃ BULGARIA",┃BG┃ DIEMA SPORT 3 HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228721&extension=ts&play_token=BT84iavtEO
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/NovaSport.png" group-title="┃BG┃ BULGARIA",┃BG┃ NOVA SPORT HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228720&extension=ts&play_token=npultRaOP2
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/RING_Bulgaria_logo.svg.png" group-title="┃BG┃ BULGARIA",┃BG┃ RING HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228718&extension=ts&play_token=V890V7mT8q
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/EUROSPORT01.png" group-title="┃BG┃ BULGARIA",┃BG┃ EUROSPORT 1 HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228716&extension=ts&play_token=m7ZAX0tBs4
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Eurosport_2._HD.png" group-title="┃BG┃ BULGARIA",┃BG┃ EUROSPORT 2 HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228715&extension=ts&play_token=OPjMy5ZmlP
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/TraceSSLogo.png" group-title="┃BG┃ BULGARIA",┃BG┃ TRACE SPORTS STARS HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228714&extension=ts&play_token=U47hWdof1I
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/automotor.png" group-title="┃BG┃ BULGARIA",┃BG┃ AUTOMOTOR SPORT HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228713&extension=ts&play_token=h9A9a46paN
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/FightBoxHD-logo.png" group-title="┃BG┃ BULGARIA",┃BG┃ FIGHTBOX HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228712&extension=ts&play_token=HsGEINKdCY
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/fastandfunbox-logo.png" group-title="┃BG┃ BULGARIA",┃BG┃ FAST AND FUNBOX HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228711&extension=ts&play_token=3omaVOMugU
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/HBO_HD_logo.png" group-title="┃BG┃ BULGARIA",┃BG┃ HBO HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228709&extension=ts&play_token=8uNzZfHt30
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/EXYU/HBO.png" group-title="┃BG┃ BULGARIA",┃BG┃ HBO 2 HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228707&extension=ts&play_token=DgmTpCs0Rl
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/HBO3_logo.png" group-title="┃BG┃ BULGARIA",┃BG┃ HBO 3 HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228706&extension=ts&play_token=rSN0b4xpXb
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Cinemax.png" group-title="┃BG┃ BULGARIA",┃BG┃ CINEMAX HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228705&extension=ts&play_token=4rTYTCeJTB
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Cinemax_2_HD.png" group-title="┃BG┃ BULGARIA",┃BG┃ CINEMAX 2 HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228704&extension=ts&play_token=6ZDfCM7uIV
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/cinebox.png" group-title="┃BG┃ BULGARIA",┃BG┃ CINEBOX HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228703&extension=ts&play_token=pChizg0K5D
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/ACTION BOX HD.png" group-title="┃BG┃ BULGARIA",┃BG┃ ACTION BOX HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228702&extension=ts&play_token=MQCW8Txn7g
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/BTV_Cinema_2016_logo.png" group-title="┃BG┃ BULGARIA",┃BG┃ BTV CINEMA
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228701&extension=ts&play_token=8qvoYeynkZ
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/btv-action.png" group-title="┃BG┃ BULGARIA",┃BG┃ BTV ACTION HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228700&extension=ts&play_token=254p7Q6B9c
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/BTV_Comedy_Bulgaria_logo.svg.png" group-title="┃BG┃ BULGARIA",┃BG┃ BTV COMEDY HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228699&extension=ts&play_token=Yt4E5uwlWF
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/BTV_Lady_Bulgaria_logo.svg.png" group-title="┃BG┃ BULGARIA",┃BG┃ BTV STORY
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228697&extension=ts&play_token=JcPKt7C7g6
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/filmboxextra.png" group-title="┃BG┃ BULGARIA",┃BG┃ FILMBOX EXTRA HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228696&extension=ts&play_token=YbBIMv8Qj1
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/FilmboxStars.png" group-title="┃BG┃ BULGARIA",┃BG┃ FILMBOX STARS
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228695&extension=ts&play_token=x3mnMVMgT7
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Diema_Family_Bulgaria_logo.svg.png" group-title="┃BG┃ BULGARIA",┃BG┃ DIEMA FAMILY
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228692&extension=ts&play_token=Jhix3VBSis
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Kino_Nova.png" group-title="┃BG┃ BULGARIA",┃BG┃ KINO NOVA
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228691&extension=ts&play_token=ImCEqu9TQ8
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/DisneyChannelEMEA.svg.png" group-title="┃BG┃ BULGARIA",┃BG┃ DISNEY CHANNEL
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228690&extension=ts&play_token=tdwCwtYGQb
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Disney_Junior.png" group-title="┃BG┃ BULGARIA",┃BG┃ DISNEY JUNIOR
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228689&extension=ts&play_token=tggNvWL7UQ
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Nick.svg.png" group-title="┃BG┃ BULGARIA",┃BG┃ NICK
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228688&extension=ts&play_token=Z1Ej2mbO68
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/JimJam.png" group-title="┃BG┃ BULGARIA",┃BG┃ JIM JAM
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228687&extension=ts&play_token=6xHbERz2gK
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/BABY_TV_HD.png" group-title="┃BG┃ BULGARIA",┃BG┃ BABY TV
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228686&extension=ts&play_token=tQunV9IZ4B
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/EKIDS.TV.png" group-title="┃BG┃ BULGARIA",┃BG┃ E-KIDS
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228685&extension=ts&play_token=1HzcROkS5j
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/NOVA_logo.svg.png" group-title="┃BG┃ BULGARIA",┃BG┃ NOVA
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228684&extension=ts&play_token=3qOrq8Dyal
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/FOX.png" group-title="┃BG┃ BULGARIA",┃BG┃ STAR CHANNEL HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228683&extension=ts&play_token=efjGK7Kz4m
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/1200px-Fox_Crime_logo.svg.png" group-title="┃BG┃ BULGARIA",┃BG┃ STAR CRIME HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228682&extension=ts&play_token=FNNPDUpyr7
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Fox_life_bg_2014.png" group-title="┃BG┃ BULGARIA",┃BG┃ STAR LIFE HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228681&extension=ts&play_token=yA5xrUMpOy
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/AXN_logo_(2015).svg.png" group-title="┃BG┃ BULGARIA",┃BG┃ AXN
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228680&extension=ts&play_token=rfXKV9Cy2a
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/AMC.png" group-title="┃BG┃ BULGARIA",┃BG┃ AMC
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228679&extension=ts&play_token=wBQDdCdIdc
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/MTV.png" group-title="┃BG┃ BULGARIA",┃BG┃ MTV
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228678&extension=ts&play_token=E3Eh9fG6k5
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/CBS_Reality.png" group-title="┃BG┃ BULGARIA",┃BG┃ CBS REALITY
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228677&extension=ts&play_token=Itro7YKhJE
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Epic-Drama.png" group-title="┃BG┃ BULGARIA",┃BG┃ EPIC DRAMA HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228676&extension=ts&play_token=nnyle0YdU6
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/NGC HD.png" group-title="┃BG┃ BULGARIA",┃BG┃ NGC HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228675&extension=ts&play_token=G2NQmyIzuk
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/natgeowild.png" group-title="┃BG┃ BULGARIA",┃BG┃ NGC WILD HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228674&extension=ts&play_token=ftVVAftkdW
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/discoverychannel.png" group-title="┃BG┃ BULGARIA",┃BG┃ DISCOVERY CHANNEL HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228673&extension=ts&play_token=oEhJxV3azi
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Investigation_Discovery_Logo.png" group-title="┃BG┃ BULGARIA",┃BG┃ INVESTIGATION DISCOVERY
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228672&extension=ts&play_token=UIafwYeT8H
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/History.png" group-title="┃BG┃ BULGARIA",┃BG┃ HISTORY HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228671&extension=ts&play_token=0WkkBPzop7
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/love-nature-logo_peacock.png" group-title="┃BG┃ BULGARIA",┃BG┃ LOVE NATURE HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228670&extension=ts&play_token=ENe8JUlSxy
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/1200px-Travel_Channel_HD_Logo.png" group-title="┃BG┃ BULGARIA",┃BG┃ TRAVEL CHANNEL HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228669&extension=ts&play_token=m2kodQIgkh
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/24kitchen.png" group-title="┃BG┃ BULGARIA",┃BG┃ 24KITCHEN HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228668&extension=ts&play_token=V9OziWXgVj
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/tlc.png" group-title="┃BG┃ BULGARIA",┃BG┃ TLC HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228667&extension=ts&play_token=gTdD9ibr6X
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/615px-Food_Network_New_Logo.png" group-title="┃BG┃ BULGARIA",┃BG┃ FOOD NETWORK HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228666&extension=ts&play_token=SMIds90VNy
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Viasat_Nature-logo.svg.png" group-title="┃BG┃ BULGARIA",┃BG┃ VIASAT NATURE
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228664&extension=ts&play_token=jPnV3EjhGz
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Viasat_History.png" group-title="┃BG┃ BULGARIA",┃BG┃ VIASAT HISTORY HD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228663&extension=ts&play_token=scy0ikoCfd
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Viasat_Explorer_HD.png" group-title="┃BG┃ BULGARIA",┃BG┃ VIASAT EXPLORE
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228662&extension=ts&play_token=0gFBklM4Dm
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/planeta.png" group-title="┃BG┃ BULGARIA",┃BG┃ PLANETA
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228655&extension=ts&play_token=peZ5Y3dvGi
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/planetafolk.png" group-title="┃BG┃ BULGARIA",┃BG┃ PLANETA FOLK
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228654&extension=ts&play_token=CUZ5t6q9nc
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Fenfolk.png" group-title="┃BG┃ BULGARIA",┃BG┃ FEN FOLK
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228653&extension=ts&play_token=dXcbVjxNn8
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/magic.png" group-title="┃BG┃ BULGARIA",┃BG┃ MAGIC
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228652&extension=ts&play_token=iMgsa7GZTe
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Folklor_TV.png" group-title="┃BG┃ BULGARIA",┃BG┃ FOLKLOR
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228651&extension=ts&play_token=eX8j6A7AI0
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/tiankovfolk.png" group-title="┃BG┃ BULGARIA",┃BG┃ TIANKOV FOLK
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228650&extension=ts&play_token=X5Pf7FvUsd
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/The_Voicen.png" group-title="┃BG┃ BULGARIA",┃BG┃ THE VOICE
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228649&extension=ts&play_token=hB07xXd0t4
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/BTV_Bulgaria_logo.svg%20(1).png" group-title="┃BG┃ BULGARIA",┃BG┃ BTV
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228648&extension=ts&play_token=R3NLPxTCxG
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Logo_of_BNT_3_(2018-).svg.png" group-title="┃BG┃ BULGARIA",┃BG┃ BNT 3
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228647&extension=ts&play_token=ETKmknUBAs
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/balkanika.png" group-title="┃BG┃ BULGARIA",┃BG┃ BALKANIKA
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228646&extension=ts&play_token=q6l3DqCj4Y
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/LOGO_FEN_TC_COLOR_SPACE.png" group-title="┃BG┃ BULGARIA",┃BG┃ FEN TV
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228645&extension=ts&play_token=bkPLGLA4Iq
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/2018_Animal_Planet_logo.svg.png" group-title="┃BG┃ BULGARIA",┃BG┃ ANIMAL PLANET
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228644&extension=ts&play_token=QHLJYljR42
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/BG78TV.png" group-title="┃BG┃ BULGARIA",┃BG┃ 7/8 TV
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228643&extension=ts&play_token=Fir5Awexl9
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/axn_black.png" group-title="┃BG┃ BULGARIA",┃BG┃ AXN BLACK
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228642&extension=ts&play_token=CtiK5gWu38
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/AXN_White_logo_(2015).svg.png" group-title="┃BG┃ BULGARIA",┃BG┃ AXN WHITE
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228641&extension=ts&play_token=4Zrp6YB23f
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/novanews.png" group-title="┃BG┃ BULGARIA",┃BG┃ NOVA NEWS
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228640&extension=ts&play_token=Y25oEGBZch
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/CARTOON_NETWORK.png" group-title="┃BG┃ BULGARIA",┃BG┃ CARTOON NETWORK
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228639&extension=ts&play_token=8Q8VssggE3
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Nick_Jr._logo_2023.svg.png" group-title="┃BG┃ BULGARIA",┃BG┃ NICK JR
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228638&extension=ts&play_token=UcH5hgls8U
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/tv1000.png" group-title="┃BG┃ BULGARIA",┃BG┃ TV1000
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228637&extension=ts&play_token=jYCZgf6Aan
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/comedybox.png" group-title="┃BG┃ BULGARIA",┃BG┃ COMEDY BOX
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228636&extension=ts&play_token=voSCIZKPTO
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Moviestar.png" group-title="┃BG┃ BULGARIA",┃BG┃ MOVIE STAR
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228635&extension=ts&play_token=CQYaP7lCx9
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/eurocom.png" group-title="┃BG┃ BULGARIA",┃BG┃ EVROKOM
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228634&extension=ts&play_token=Rww84QmOc8
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/tv1.png" group-title="┃BG┃ BULGARIA",┃BG┃ TV1
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228633&extension=ts&play_token=05FFQh1Wh7
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/max-sport-1-logo%20(1).png" group-title="┃BG┃ BULGARIA",┃BG┃ MAX SPORT 1
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228632&extension=ts&play_token=o7jyZJJPlK
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/maxsport2.png" group-title="┃BG┃ BULGARIA",┃BG┃ MAX SPORT 2
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228631&extension=ts&play_token=wXp1CwxTWJ
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Max-sport-3.-logo.png" group-title="┃BG┃ BULGARIA",┃BG┃ MAX SPORT 3
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228630&extension=ts&play_token=D2SzLoUyoe
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/maxsport4.png" group-title="┃BG┃ BULGARIA",┃BG┃ MAX SPORT 4
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228629&extension=ts&play_token=PfmETsxFVK
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Diema-Sport-2.png" group-title="┃BG┃ BULGARIA",┃BG┃ DIEMA SPORT
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228628&extension=ts&play_token=9lXTKQqUlj
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Diema-Sport-2.png" group-title="┃BG┃ BULGARIA",┃BG┃ DIEMA SPORT 2
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228627&extension=ts&play_token=XBirhefHTs
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Diema-Sport-2.png" group-title="┃BG┃ BULGARIA",┃BG┃ DIEMA SPORT 3
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228626&extension=ts&play_token=REUrkQJr7l
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Logo_of_CITY_TV.png" group-title="┃BG┃ BULGARIA",┃BG┃ CITY TV
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228620&extension=ts&play_token=1tFJDsNLXj
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/planeta.png" group-title="┃BG┃ BULGARIA",┃BG┃ PLANETA TV
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228619&extension=ts&play_token=RrwvVuivPc
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Da_Vinci_Primary_Logo_RGB_Red_AW.png" group-title="┃BG┃ BULGARIA",┃BG┃ DA VINCI
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228616&extension=ts&play_token=sMTAKxLgXb
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/NickToons_TV.png" group-title="┃BG┃ BULGARIA",┃BG┃ NICK TOONS
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228614&extension=ts&play_token=X8fx5mnKk5
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/DM_sat_Logo.png" group-title="┃BG┃ BULGARIA",┃BG┃ DM SAT
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228613&extension=ts&play_token=8vxHjPsnsZ
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/mezzo-tv3186.logowik.png" group-title="┃BG┃ BULGARIA",┃BG┃ MEZZO
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228612&extension=ts&play_token=ZL170S70FH
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/ROMANIA/tdc.png" group-title="┃BG┃ BULGARIA",┃BG┃ TDC DIZI
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228611&extension=ts&play_token=MGTAHb7EbB
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/NostalgiaTV-logo.png" group-title="┃BG┃ BULGARIA",┃BG┃ NOSTALIGA
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228610&extension=ts&play_token=uVyLZYNYp6
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Crime_+_Investigation_Logo_10.2019.svg.png" group-title="┃BG┃ BULGARIA",┃BG┃ CRIME & INVESTIGATION
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228608&extension=ts&play_token=aVLbszVJxy
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/theworld.png" group-title="┃BG┃ BULGARIA",┃BG┃ THE WORLD
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228607&extension=ts&play_token=pbNYcAV3KS
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/travelxplogo.png" group-title="┃BG┃ BULGARIA",┃BG┃ TRAVEL TV
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228605&extension=ts&play_token=rNAVR450r0
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/HGTV_2010.svg.png" group-title="┃BG┃ BULGARIA",┃BG┃ HGTV
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228604&extension=ts&play_token=iPBtF31Ofn
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/docubox-logo.png" group-title="┃BG┃ BULGARIA",┃BG┃ DOCUBOX
-http://185.102.171.235:80/play/live.php?mac=00:1B:79:45:40:70&stream=228603&extension=ts&play_token=vHeveTTxkp
+#EXTINF:-1 tvg-id="24Kitchen.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154757.png" group-title="BULGARIA",BG| 24 KITCHEN [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154757&extension=ts
+#EXTINF:-1 tvg-id="24Kitchen.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154758.png" group-title="BULGARIA",BG| 24 KITCHEN HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154758&extension=ts
+#EXTINF:-1 tvg-id="BG|360TUNEBOX.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1532094.png" group-title="BULGARIA",BG| 360 TUNEBOX FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1532094&extension=ts
+#EXTINF:-1 tvg-id="BG|7/8TV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154816.png" group-title="BULGARIA",BG| 7/8 TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1994424&extension=ts
+#EXTINF:-1 tvg-id="BG|7/8TV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154816.png" group-title="BULGARIA",BG| 7/8 TV FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154816&extension=ts
+#EXTINF:-1 tvg-id="AgroTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154765.png" group-title="BULGARIA",BG| AGRO TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154765&extension=ts
+#EXTINF:-1 tvg-id="AlfaTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154766.png" group-title="BULGARIA",BG| ALFA TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154766&extension=ts
+#EXTINF:-1 tvg-id="BG|AMC.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154760.png" group-title="BULGARIA",BG| AMC [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154760&extension=ts
+#EXTINF:-1 tvg-id="AnimalPlanet.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154767.png" group-title="BULGARIA",BG| ANIMAL PLANET [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154767&extension=ts
+#EXTINF:-1 tvg-id="AnimalPlanet.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154768.png" group-title="BULGARIA",BG| ANIMAL PLANET HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154768&extension=ts
+#EXTINF:-1 tvg-id="BG|ARENAACTION.bg" tvg-logo="http://103.176.90.154/picons/logos/BULGARIA/ARENAACTION.png" group-title="BULGARIA",BG| ARENA ACTION HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154759&extension=ts
+#EXTINF:-1 tvg-id="BG|ARENACOMEDY.bg" tvg-logo="http://103.176.90.154/picons/logos/BULGARIA/ARENACOMEDY.png" group-title="BULGARIA",BG| ARENA COMEDY [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154808&extension=ts
+#EXTINF:-1 tvg-id="BG|ARENALIFE.bg" tvg-logo="http://103.176.90.154/picons/logos/BULGARIA/ARENALIFE.png" group-title="BULGARIA",BG| ARENA LIFE [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154809&extension=ts
+#EXTINF:-1 tvg-id="BG|AUTOMOTOSPORT.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154761.png" group-title="BULGARIA",BG| AUTO MOTO SPORT HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154761&extension=ts
+#EXTINF:-1 tvg-id="AXN.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154762.png" group-title="BULGARIA",BG| AXN [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154762&extension=ts
+#EXTINF:-1 tvg-id="AXNBlack.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154763.png" group-title="BULGARIA",BG| AXN BLACK [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154763&extension=ts
+#EXTINF:-1 tvg-id="AXNWhite.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154764.png" group-title="BULGARIA",BG| AXN WHITE [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154764&extension=ts
+#EXTINF:-1 tvg-id="BabyTV.eu" tvg-logo="http://103.176.90.154/picons/logos/logos/154770.png" group-title="BULGARIA",BG| BABY TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154770&extension=ts
+#EXTINF:-1 tvg-id="BG|BALKANMUSICTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1525615.png" group-title="BULGARIA",BG| BALKAN MUSIC TV HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1525615&extension=ts
+#EXTINF:-1 tvg-id="BalkanikaMusicTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154794.png" group-title="BULGARIA",BG| BALKANIKA MUSIC [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154794&extension=ts
+#EXTINF:-1 tvg-id="BalkanikaMusicTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154795.png" group-title="BULGARIA",BG| BALKANIKA MUSIC TV HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154795&extension=ts
+#EXTINF:-1 tvg-id="BG|BEZBAGAJ.bg" tvg-logo="http://103.176.90.154/picons/logos/BULGARIA/BEZBAGAJ.png" group-title="BULGARIA",BG| BEZ BAGAJ FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2163048&extension=ts
+#EXTINF:-1 tvg-id="BGMusicChannel.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154771.png" group-title="BULGARIA",BG| BG MUSIC [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154771&extension=ts
+#EXTINF:-1 tvg-id="BGMusicChannel.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154772.png" group-title="BULGARIA",BG| BG MUSIC HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154772&extension=ts
+#EXTINF:-1 tvg-id="BHTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154774.png" group-title="BULGARIA",BG| BHTV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154774&extension=ts
+#EXTINF:-1 tvg-id="BG|BLOOMBERG.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154776.png" group-title="BULGARIA",BG| BLOOMBERG [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154776&extension=ts
+#EXTINF:-1 tvg-id="BG|BLOOMBERGTVBULGARIA.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154797.png" group-title="BULGARIA",BG| BLOOMBERG TV BULGARIA HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154797&extension=ts
+#EXTINF:-1 tvg-id="BNT1.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154778.png" group-title="BULGARIA",BG| BNT 1 [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154778&extension=ts
+#EXTINF:-1 tvg-id="BNT1.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154779.png" group-title="BULGARIA",BG| BNT 1 FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154779&extension=ts
+#EXTINF:-1 tvg-id="BNT2.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154780.png" group-title="BULGARIA",BG| BNT 2 [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154780&extension=ts
+#EXTINF:-1 tvg-id="BNT2.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154781.png" group-title="BULGARIA",BG| BNT 2 FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154781&extension=ts
+#EXTINF:-1 tvg-id="BNT3.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154782.png" group-title="BULGARIA",BG| BNT 3 FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154782&extension=ts
+#EXTINF:-1 tvg-id="BNT4.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154783.png" group-title="BULGARIA",BG| BNT 4 FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154783&extension=ts
+#EXTINF:-1 tvg-id="BNT4.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154784.png" group-title="BULGARIA",BG| BNT 4 HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154784&extension=ts
+#EXTINF:-1 tvg-id="BG|BOX.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154800.png" group-title="BULGARIA",BG| BOX HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154800&extension=ts
+#EXTINF:-1 tvg-id="BG|BOXTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154786.png" group-title="BULGARIA",BG| BOX TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154786&extension=ts
+#EXTINF:-1 tvg-id="BTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154787.png" group-title="BULGARIA",BG| BTV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154787&extension=ts
+#EXTINF:-1 tvg-id="BTVAction.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154945.png" group-title="BULGARIA",BG| BTV ACTION FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154945&extension=ts
+#EXTINF:-1 tvg-id="BTVAction.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154788.png" group-title="BULGARIA",BG| BTV ACTION HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154788&extension=ts
+#EXTINF:-1 tvg-id="BTVCinema.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154789.png" group-title="BULGARIA",BG| BTV CINEMA [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154789&extension=ts
+#EXTINF:-1 tvg-id="BTVComedy.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154790.png" group-title="BULGARIA",BG| BTV COMEDY [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154790&extension=ts
+#EXTINF:-1 tvg-id="BTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154791.png" group-title="BULGARIA",BG| BTV HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154791&extension=ts
+#EXTINF:-1 tvg-id="BTVStory.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154792.png" group-title="BULGARIA",BG| BTV STORY [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154792&extension=ts
+#EXTINF:-1 tvg-id="BTVStory.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1374365.png" group-title="BULGARIA",BG| BTV STORY FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1374365&extension=ts
+#EXTINF:-1 tvg-id="BG|BULGARIA24.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154801.png" group-title="BULGARIA",BG| BULGARIA 24 [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154801&extension=ts
+#EXTINF:-1 tvg-id="BulgariaOnAir.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154798.png" group-title="BULGARIA",BG| BULGARIA ON AIR [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154798&extension=ts
+#EXTINF:-1 tvg-id="BulgariaOnAir.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154802.png" group-title="BULGARIA",BG| BULGARIA ON AIR HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154802&extension=ts
+#EXTINF:-1 tvg-id="BG|C&INETWORK.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154803.png" group-title="BULGARIA",BG| C&I NETWORK [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154803&extension=ts
+#EXTINF:-1 tvg-id="CartoonNetwork.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154804.png" group-title="BULGARIA",BG| CARTOON NETWORK FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154804&extension=ts
+#EXTINF:-1 tvg-id="BG|CARTOONITO.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154799.png" group-title="BULGARIA",BG| CARTOONITO FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154799&extension=ts
+#EXTINF:-1 tvg-id="BG|CBSREAILTY.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154805.png" group-title="BULGARIA",BG| CBS REAILTY [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154805&extension=ts
+#EXTINF:-1 tvg-id="BG|CHASSEETPECHE.bg" tvg-logo="http://103.176.90.154/picons/logos/LOGOSNEW/CHASSEETPECHE.png" group-title="BULGARIA",BG| CHASSE ET PECHE FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2137230&extension=ts
+#EXTINF:-1 tvg-id="BG|CINETVPLUS.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1758108.png" group-title="BULGARIA",BG| CINE TV PLUS FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1758108&extension=ts
+#EXTINF:-1 tvg-id="Cinemax.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154810.png" group-title="BULGARIA",BG| CINEMAX [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154810&extension=ts
+#EXTINF:-1 tvg-id="Cinemax2.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154811.png" group-title="BULGARIA",BG| CINEMAX 2 [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154811&extension=ts
+#EXTINF:-1 tvg-id="Cinemax2.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154812.png" group-title="BULGARIA",BG| CINEMAX 2 HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154812&extension=ts
+#EXTINF:-1 tvg-id="Cinemax.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154813.png" group-title="BULGARIA",BG| CINEMAX HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154813&extension=ts
+#EXTINF:-1 tvg-id="BG|CINESTAR1.bg" tvg-logo="" group-title="BULGARIA",BG| CINESTAR 1 FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2140883&extension=ts
+#EXTINF:-1 tvg-id="BG|CINESTARACTION.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1985801.png" group-title="BULGARIA",BG| CINESTAR ACTION FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1985801&extension=ts
+#EXTINF:-1 tvg-id="BG|CITYTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154806.png" group-title="BULGARIA",BG| CITY TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154806&extension=ts
+#EXTINF:-1 tvg-id="BG|CODEFASHIONTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154814.png" group-title="BULGARIA",BG| CODE FASHION TV HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154814&extension=ts
+#EXTINF:-1 tvg-id="BG|CODEHEALTHTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1491967.png" group-title="BULGARIA",BG| CODE HEALTH TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1491967&extension=ts
+#EXTINF:-1 tvg-id="BG|DAVINCILEARNING.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154825.png" group-title="BULGARIA",BG| DAVINCI LEARNING [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154825&extension=ts
+#EXTINF:-1 tvg-id="Diema.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154817.png" group-title="BULGARIA",BG| DIEMA FAMILY [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154817&extension=ts
+#EXTINF:-1 tvg-id="Diema.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154818.png" group-title="BULGARIA",BG| DIEMA HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154818&extension=ts
+#EXTINF:-1 tvg-id="DiemaSport.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154819.png" group-title="BULGARIA",BG| DIEMA SPORT 1 HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154819&extension=ts
+#EXTINF:-1 tvg-id="DiemaSport2.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154826.png" group-title="BULGARIA",BG| DIEMA SPORT 2 [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154826&extension=ts
+#EXTINF:-1 tvg-id="DiemaSport2.bg" tvg-logo="" group-title="BULGARIA",BG| DIEMA SPORT 2 4K [4K]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2140885&extension=ts
+#EXTINF:-1 tvg-id="DiemaSport2.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154820.png" group-title="BULGARIA",BG| DIEMA SPORT 2 HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154820&extension=ts
+#EXTINF:-1 tvg-id="DiemaSport3.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1457953.png" group-title="BULGARIA",BG| DIEMA SPORT 3 4K [4K]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2131034&extension=ts
+#EXTINF:-1 tvg-id="DiemaSport3.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154916.png" group-title="BULGARIA",BG| DIEMA SPORT 3 FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154916&extension=ts
+#EXTINF:-1 tvg-id="DiemaSport3.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1457953.png" group-title="BULGARIA",BG| DIEMA SPORT 3 HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1457953&extension=ts
+#EXTINF:-1 tvg-id="DiemaSport.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154827.png" group-title="BULGARIA",BG| DIEMA SPORT FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154827&extension=ts
+#EXTINF:-1 tvg-id="Diema.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154821.png" group-title="BULGARIA",BG| DIEMA TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154821&extension=ts
+#EXTINF:-1 tvg-id="BG|DISCOVERYCHANNEL.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154828.png" group-title="BULGARIA",BG| DISCOVERY CHANNEL HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154828&extension=ts
+#EXTINF:-1 tvg-id="DisneyChannel.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154822.png" group-title="BULGARIA",BG| DISNEY CHANNEL [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154822&extension=ts
+#EXTINF:-1 tvg-id="BG|DISNEYJUNIOR.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154832.png" group-title="BULGARIA",BG| DISNEY JUNIOR [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154832&extension=ts
+#EXTINF:-1 tvg-id="BG|DIZITV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1758308.png" group-title="BULGARIA",BG| DIZI TV FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1758308&extension=ts
+#EXTINF:-1 tvg-id="BG|DJAZZ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1532093.png" group-title="BULGARIA",BG| DJAZZ HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1532093&extension=ts
+#EXTINF:-1 tvg-id="BG|DOCUBOX.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154833.png" group-title="BULGARIA",BG| DOCUBOX HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154833&extension=ts
+#EXTINF:-1 tvg-id="BG|DSTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154824.png" group-title="BULGARIA",BG| DSTV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154824&extension=ts
+#EXTINF:-1 tvg-id="BG|DUCKTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154834.png" group-title="BULGARIA",BG| DUCK TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154834&extension=ts
+#EXTINF:-1 tvg-id="BG|EKIDS.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154835.png" group-title="BULGARIA",BG| E-KIDS [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154835&extension=ts
+#EXTINF:-1 tvg-id="BG|EPICDRAMA.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154840.png" group-title="BULGARIA",BG| EPICDRAMA HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154840&extension=ts
+#EXTINF:-1 tvg-id="BG|EUROFOLKTV.bg" tvg-logo="http://103.176.90.154/picons/logos/BULGARIA/EUROFOLK.png" group-title="BULGARIA",BG| EURO FOLK TV FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2163050&extension=ts
+#EXTINF:-1 tvg-id="EuronewsEnglish" tvg-logo="http://103.176.90.154/picons/logos/logos/154923.png" group-title="BULGARIA",BG| EURONEWS FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154923&extension=ts
+#EXTINF:-1 tvg-id="Eurosport1.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154836.png" group-title="BULGARIA",BG| EUROSPORT [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154836&extension=ts
+#EXTINF:-1 tvg-id="Eurosport2.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154841.png" group-title="BULGARIA",BG| EUROSPORT 2 [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154841&extension=ts
+#EXTINF:-1 tvg-id="Eurosport2.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154837.png" group-title="BULGARIA",BG| EUROSPORT 2 HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154837&extension=ts
+#EXTINF:-1 tvg-id="Eurosport1.bg" tvg-logo="" group-title="BULGARIA",BG| EUROSPORT 4K [4K]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2140884&extension=ts
+#EXTINF:-1 tvg-id="Eurosport1.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154842.png" group-title="BULGARIA",BG| EUROSPORT HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154842&extension=ts
+#EXTINF:-1 tvg-id="BG|EVROKOM.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154838.png" group-title="BULGARIA",BG| EVROKOM [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154838&extension=ts
+#EXTINF:-1 tvg-id="BG|EVROKOM.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154839.png" group-title="BULGARIA",BG| EVROKOM HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154839&extension=ts
+#EXTINF:-1 tvg-id="BG|FASHIONBOX.bg" tvg-logo="" group-title="BULGARIA",BG| FASHION BOX HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2142823&extension=ts
+#EXTINF:-1 tvg-id="BG|FENFOLKTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154850.png" group-title="BULGARIA",BG| FEN FOLK TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154850&extension=ts
+#EXTINF:-1 tvg-id="BG|FENTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154844.png" group-title="BULGARIA",BG| FEN TV HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154844&extension=ts
+#EXTINF:-1 tvg-id="BG|FENTVSD.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154845.png" group-title="BULGARIA",BG| FEN TV SD [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154845&extension=ts
+#EXTINF:-1 tvg-id="BG|FIGHTBOX.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154851.png" group-title="BULGARIA",BG| FIGHTBOX HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154851&extension=ts
+#EXTINF:-1 tvg-id="BG|FIGHTKLUB.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1758311.png" group-title="BULGARIA",BG| FIGHTKLUB FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1758311&extension=ts
+#EXTINF:-1 tvg-id="Filmbox.bg" tvg-logo="http://103.176.90.154/picons/logos/POLANDNEW/FILMBOXEMOTION.png" group-title="BULGARIA",BG| FILMBOX+ EMOTION FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2134367&extension=ts
+#EXTINF:-1 tvg-id="Filmbox.bg" tvg-logo="http://103.176.90.154/picons/logos/POLANDNEW/FILMBOXFESTIVAL.png" group-title="BULGARIA",BG| FILMBOX+ FESTIVAL FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2134365&extension=ts
+#EXTINF:-1 tvg-id="Filmbox.bg" tvg-logo="http://103.176.90.154/picons/logos/POLANDNEW/FILMBOXLOVECRIME.png" group-title="BULGARIA",BG| FILMBOX+ LOVE&CRIME FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2134366&extension=ts
+#EXTINF:-1 tvg-id="Filmbox.bg" tvg-logo="http://103.176.90.154/picons/logos/POLANDNEW/FILMBOXONE.png" group-title="BULGARIA",BG| FILMBOX+ ONE FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2134368&extension=ts
+#EXTINF:-1 tvg-id="BG|FISHING&HUNTING.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1985803.png" group-title="BULGARIA",BG| FISHING & HUNTING FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1985803&extension=ts
+#EXTINF:-1 tvg-id="BG|FIX&FOXI.bg" tvg-logo="http://103.176.90.154/picons/logos/BULGARIA/FIXFOXI.png" group-title="BULGARIA",BG| FIX & FOXI [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1769933&extension=ts
+#EXTINF:-1 tvg-id="FolklorTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154847.png" group-title="BULGARIA",BG| FOLKLOR TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154847&extension=ts
+#EXTINF:-1 tvg-id="FolklorTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154855.png" group-title="BULGARIA",BG| FOLKLOR TV HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154855&extension=ts
+#EXTINF:-1 tvg-id="BG|FOODNETWORK.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154848.png" group-title="BULGARIA",BG| FOOD NETWORK [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154848&extension=ts
+#EXTINF:-1 tvg-id="BG|GALAXY.bg" tvg-logo="http://103.176.90.154/picons/logos/LOGOSNEW/GALAXY.png" group-title="BULGARIA",BG| GALAXY FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2130855&extension=ts
+#EXTINF:-1 tvg-id="BG|GAMETOON.bg" tvg-logo="" group-title="BULGARIA",BG| GAMETOON [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2142822&extension=ts
+#EXTINF:-1 tvg-id="BG|H2.bg" tvg-logo="http://103.176.90.154/picons/logos/BULGARIA/H2.png" group-title="BULGARIA",BG| H2 FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2063763&extension=ts
+#EXTINF:-1 tvg-id="HBO.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154861.png" group-title="BULGARIA",BG| HBO 1 HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154861&extension=ts
+#EXTINF:-1 tvg-id="HBO2.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154862.png" group-title="BULGARIA",BG| HBO 2 HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154862&extension=ts
+#EXTINF:-1 tvg-id="HBO3.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154863.png" group-title="BULGARIA",BG| HBO 3 HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154863&extension=ts
+#EXTINF:-1 tvg-id="HGTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1571550.png" group-title="BULGARIA",BG| HGTV HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1571550&extension=ts
+#EXTINF:-1 tvg-id="BG|HISTORYCHANNEL.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154866.png" group-title="BULGARIA",BG| HISTORY CHANNEL [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154866&extension=ts
+#EXTINF:-1 tvg-id="BG|HISTORYCHANNEL.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154867.png" group-title="BULGARIA",BG| HISTORY CHANNEL HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154867&extension=ts
+#EXTINF:-1 tvg-id="BG|HITMIXMUSIC.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154868.png" group-title="BULGARIA",BG| HIT MIX MUSIC [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154868&extension=ts
+#EXTINF:-1 tvg-id="BG|HOBBYLOV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1758315.png" group-title="BULGARIA",BG| HOBBY LOV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1758315&extension=ts
+#EXTINF:-1 tvg-id="BG|HOME4K.bg" tvg-logo="" group-title="BULGARIA",BG| HOME 4K [4K]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2140886&extension=ts
+#EXTINF:-1 tvg-id="BG|HOPECHANNEL.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1508638.png" group-title="BULGARIA",BG| HOPE CHANNEL [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1508638&extension=ts
+#EXTINF:-1 tvg-id="BG|IDXTRA.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154871.png" group-title="BULGARIA",BG| ID XTRA [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154871&extension=ts
+#EXTINF:-1 tvg-id="BG|IDXTRA.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154872.png" group-title="BULGARIA",BG| ID XTRA HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154872&extension=ts
+#EXTINF:-1 tvg-id="BG|IDJMUSICTV.bg" tvg-logo="" group-title="BULGARIA",BG| IDJ MUSIC TV HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2142183&extension=ts
+#EXTINF:-1 tvg-id="BG|JIMJAM.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154874.png" group-title="BULGARIA",BG| JIM JAM [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154874&extension=ts
+#EXTINF:-1 tvg-id="BG|KANAL0.bg" tvg-logo="http://103.176.90.154/picons/logos/BULGARIA/KANAL0.png" group-title="BULGARIA",BG| KANAL 0 [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1758310&extension=ts
+#EXTINF:-1 tvg-id="BG|KANAL3.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1510040.png" group-title="BULGARIA",BG| KANAL 3 FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1510040&extension=ts
+#EXTINF:-1 tvg-id="BG|KANAL4.bg" tvg-logo="http://103.176.90.154/picons/logos/LOGOSNEW/KANAL4.png" group-title="BULGARIA",BG| KANAL 4 FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2130857&extension=ts
+#EXTINF:-1 tvg-id="KinoNova.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154876.png" group-title="BULGARIA",BG| KINO NOVA [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154876&extension=ts
+#EXTINF:-1 tvg-id="BG|KISS13.bg" tvg-logo="" group-title="BULGARIA",BG| KISS 13 [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2142187&extension=ts
+#EXTINF:-1 tvg-id="BG|LOV&RIBOLOV.bg" tvg-logo="" group-title="BULGARIA",BG| LOV & RIBOLOV FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2142168&extension=ts
+#EXTINF:-1 tvg-id="BG|LOVENATURE.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1775776.png" group-title="BULGARIA",BG| LOVE NATURE FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1775776&extension=ts
+#EXTINF:-1 tvg-id="BG|LOVENATURE.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1758319.png" group-title="BULGARIA",BG| LOVE NATURE HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1758319&extension=ts
+#EXTINF:-1 tvg-id="BG|LTVBULGARIA.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1508641.png" group-title="BULGARIA",BG| LTV BULGARIA [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1508641&extension=ts
+#EXTINF:-1 tvg-id="BG|LUXETV4K.bg" tvg-logo="" group-title="BULGARIA",BG| LUXE TV 4K [4K]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2140887&extension=ts
+#EXTINF:-1 tvg-id="BG|MAGICTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154878.png" group-title="BULGARIA",BG| MAGIC TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154878&extension=ts
+#EXTINF:-1 tvg-id="BG|MATEKITCHEN.bg" tvg-logo="http://103.176.90.154/picons/logos/LOGOSNEW/MATEKITCHEN.png" group-title="BULGARIA",BG| MATE KITCHEN FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2129847&extension=ts
+#EXTINF:-1 tvg-id="BG|MAXONE.bg" tvg-logo="http://103.176.90.154/picons/logos/BULGARIA/MAXONE.png" group-title="BULGARIA",BG| MAX ONE FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2109895&extension=ts
+#EXTINF:-1 tvg-id="BG|MAXSPORT1.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/83260.png" group-title="BULGARIA",BG| MAX SPORT 1 FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=83260&extension=ts
+#EXTINF:-1 tvg-id="BG|MAXSPORT1.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154879.png" group-title="BULGARIA",BG| MAX SPORT 1 HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154879&extension=ts
+#EXTINF:-1 tvg-id="BG|MAXSPORT2.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/83259.png" group-title="BULGARIA",BG| MAX SPORT 2 FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=83259&extension=ts
+#EXTINF:-1 tvg-id="BG|MAXSPORT2.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154880.png" group-title="BULGARIA",BG| MAX SPORT 2 HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154880&extension=ts
+#EXTINF:-1 tvg-id="BG|MAXSPORT3.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/83258.png" group-title="BULGARIA",BG| MAX SPORT 3 FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=83258&extension=ts
+#EXTINF:-1 tvg-id="BG|MAXSPORT3.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154881.png" group-title="BULGARIA",BG| MAX SPORT 3 HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154881&extension=ts
+#EXTINF:-1 tvg-id="BG|MAXSPORT4.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/83257.png" group-title="BULGARIA",BG| MAX SPORT 4 FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=83257&extension=ts
+#EXTINF:-1 tvg-id="BG|MAXSPORT4.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154882.png" group-title="BULGARIA",BG| MAX SPORT 4 HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154882&extension=ts
+#EXTINF:-1 tvg-id="BG|MMATV.bg" tvg-logo="" group-title="BULGARIA",BG| MMA TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2142745&extension=ts
+#EXTINF:-1 tvg-id="BG|MOTORVISION.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1517948.png" group-title="BULGARIA",BG| MOTORVISION HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1517948&extension=ts
+#EXTINF:-1 tvg-id="BG|MOVIESTAR.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154884.png" group-title="BULGARIA",BG| MOVIE STAR [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154884&extension=ts
+#EXTINF:-1 tvg-id="BG|MOVIESTARFULL.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154883.png" group-title="BULGARIA",BG| MOVIE STAR FULL HD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154883&extension=ts
+#EXTINF:-1 tvg-id="MTVClassic.uk" tvg-logo="http://103.176.90.154/picons/logos/logos/1616434.png" group-title="BULGARIA",BG| MTV CLASSIC [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1616434&extension=ts
+#EXTINF:-1 tvg-id="MTVGlobal" tvg-logo="http://103.176.90.154/picons/logos/logos/1616435.png" group-title="BULGARIA",BG| MTV FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1616435&extension=ts
+#EXTINF:-1 tvg-id="MTVHits.uk" tvg-logo="http://103.176.90.154/picons/logos/logos/1616437.png" group-title="BULGARIA",BG| MTV HITS [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1616437&extension=ts
+#EXTINF:-1 tvg-id="BG|NASHVILLETV.bg" tvg-logo="" group-title="BULGARIA",BG| NASHVILLE TV HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2142184&extension=ts
+#EXTINF:-1 tvg-id="NatGeoHD.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154892.png" group-title="BULGARIA",BG| NAT GEO HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154892&extension=ts
+#EXTINF:-1 tvg-id="NatGeoWildHD.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154893.png" group-title="BULGARIA",BG| NAT GEO WILD HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154893&extension=ts
+#EXTINF:-1 tvg-id="NationalGeographic.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154886.png" group-title="BULGARIA",BG| NATIONAL GEOGRAPHIC [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154886&extension=ts
+#EXTINF:-1 tvg-id="BG|NICKJR.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154895.png" group-title="BULGARIA",BG| NICK JR [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154895&extension=ts
+#EXTINF:-1 tvg-id="Nickelodeon.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154896.png" group-title="BULGARIA",BG| NICKELODEON [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154896&extension=ts
+#EXTINF:-1 tvg-id="BG|NICKTOONS.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1758313.png" group-title="BULGARIA",BG| NICKTOONS [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1758313&extension=ts
+#EXTINF:-1 tvg-id="BG|NOSTALGIA.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1758109.png" group-title="BULGARIA",BG| NOSTALGIA HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1758109&extension=ts
+#EXTINF:-1 tvg-id="NovaTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154887.png" group-title="BULGARIA",BG| NOVA [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154887&extension=ts
+#EXTINF:-1 tvg-id="NovaNews.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1508635.png" group-title="BULGARIA",BG| NOVA NEWS [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1508635&extension=ts
+#EXTINF:-1 tvg-id="NovaNews.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1141345.png" group-title="BULGARIA",BG| NOVA NEWS HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1141345&extension=ts
+#EXTINF:-1 tvg-id="NovaSport.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154888.png" group-title="BULGARIA",BG| NOVA SPORT [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154888&extension=ts
+#EXTINF:-1 tvg-id="NovaSport.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154889.png" group-title="BULGARIA",BG| NOVA SPORT HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154889&extension=ts
+#EXTINF:-1 tvg-id="NovaTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154890.png" group-title="BULGARIA",BG| NOVA TV HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154890&extension=ts
+#EXTINF:-1 tvg-id="BG|PERVIYKANAL.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154898.png" group-title="BULGARIA",BG| PERVIY KANAL [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154898&extension=ts
+#EXTINF:-1 tvg-id="BG|PICKBOX1.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/PICKBOX1.png" group-title="BULGARIA",BG| PICKBOX 1 [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2019595&extension=ts
+#EXTINF:-1 tvg-id="BG|PLANETA.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154908.png" group-title="BULGARIA",BG| PLANETA [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154908&extension=ts
+#EXTINF:-1 tvg-id="BG|PLANETA4K.bg" tvg-logo="http://103.176.90.154/picons/logos/BULGARIA/PLANETA.png" group-title="BULGARIA",BG| PLANETA 4K [4K]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1841724&extension=ts
+#EXTINF:-1 tvg-id="BG|PLANETA.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154900.png" group-title="BULGARIA",BG| PLANETA FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154900&extension=ts
+#EXTINF:-1 tvg-id="BG|PLANETAFOLK.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154899.png" group-title="BULGARIA",BG| PLANETA FOLK FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154899&extension=ts
+#EXTINF:-1 tvg-id="BG|PLANETATV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154901.png" group-title="BULGARIA",BG| PLANETA TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154901&extension=ts
+#EXTINF:-1 tvg-id="BG|POTVTRAKIA.bg" tvg-logo="" group-title="BULGARIA",BG| PO TV TRAKIA [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2142821&extension=ts
+#EXTINF:-1 tvg-id="BG|PPTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154902.png" group-title="BULGARIA",BG| PP TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154902&extension=ts
+#EXTINF:-1 tvg-id="BG|RETROMUSICTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1508639.png" group-title="BULGARIA",BG| RETRO MUSIC TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1508639&extension=ts
+#EXTINF:-1 tvg-id="BG|RIMEXTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1508637.png" group-title="BULGARIA",BG| RIMEX TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1508637&extension=ts
+#EXTINF:-1 tvg-id="Ring.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154910.png" group-title="BULGARIA",BG| RING HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154910&extension=ts
+#EXTINF:-1 tvg-id="Ring.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154911.png" group-title="BULGARIA",BG| RING TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154911&extension=ts
+#EXTINF:-1 tvg-id="BG|RODINATV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154913.png" group-title="BULGARIA",BG| RODINA TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154913&extension=ts
+#EXTINF:-1 tvg-id="BG|ROMATV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154912.png" group-title="BULGARIA",BG| ROMA TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154912&extension=ts
+#EXTINF:-1 tvg-id="BG|SHUMENTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/SHUMENT.png" group-title="BULGARIA",BG| SHUMEN TV FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1762852&extension=ts
+#EXTINF:-1 tvg-id="BG|SKYSHOWTIME1.bg" tvg-logo="" group-title="BULGARIA",BG| SKY SHOWTIME 1 FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2141891&extension=ts
+#EXTINF:-1 tvg-id="BG|SKYSHOWTIME2.bg" tvg-logo="" group-title="BULGARIA",BG| SKY SHOWTIME 2 FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2141892&extension=ts
+#EXTINF:-1 tvg-id="BG|SOUL&PEPPER.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1985778.png" group-title="BULGARIA",BG| SOUL & PEPPER FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1985778&extension=ts
+#EXTINF:-1 tvg-id="BG|SPORTAL.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1447191.png" group-title="BULGARIA",BG| SPORTAL [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1447191&extension=ts
+#EXTINF:-1 tvg-id="StarChannel.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154849.png" group-title="BULGARIA",BG| STAR CHANNEL [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154849&extension=ts
+#EXTINF:-1 tvg-id="StarCrime.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154856.png" group-title="BULGARIA",BG| STAR CRIME [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154856&extension=ts
+#EXTINF:-1 tvg-id="StarCrime.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154857.png" group-title="BULGARIA",BG| STAR CRIME HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154857&extension=ts
+#EXTINF:-1 tvg-id="StarLife.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154858.png" group-title="BULGARIA",BG| STAR LIFE [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154858&extension=ts
+#EXTINF:-1 tvg-id="StarLife.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154859.png" group-title="BULGARIA",BG| STAR LIFE HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154859&extension=ts
+#EXTINF:-1 tvg-id="BG|STARAZAGORATV.bg" tvg-logo="" group-title="BULGARIA",BG| STARA ZAGORA TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2142185&extension=ts
+#EXTINF:-1 tvg-id="BG|STOYCHEVTV.bg" tvg-logo="" group-title="BULGARIA",BG| STOYCHEV TV HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2142186&extension=ts
+#EXTINF:-1 tvg-id="BG|SUPPERTOONS.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1758312.png" group-title="BULGARIA",BG| SUPPERTOONS HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1758312&extension=ts
+#EXTINF:-1 tvg-id="BG|TELENEWS.bg" tvg-logo="http://103.176.90.154/picons/logos/LOGOSNEW/TELENEWS.png" group-title="BULGARIA",BG| TELENEWS FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2130856&extension=ts
+#EXTINF:-1 tvg-id="TheVoice.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154928.png" group-title="BULGARIA",BG| THE VOICE [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154928&extension=ts
+#EXTINF:-1 tvg-id="TheVoice.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1529010.png" group-title="BULGARIA",BG| THE VOICE FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1529010&extension=ts
+#EXTINF:-1 tvg-id="BG|THEWORLD.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154785.png" group-title="BULGARIA",BG| THE WORLD [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154785&extension=ts
+#EXTINF:-1 tvg-id="BG|THISISBULGARIA.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1508640.png" group-title="BULGARIA",BG| THIS IS BULGARIA [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1508640&extension=ts
+#EXTINF:-1 tvg-id="BG|TIANKOVFOLK.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154930.png" group-title="BULGARIA",BG| TIANKOV FOLK HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154930&extension=ts
+#EXTINF:-1 tvg-id="BG|TIANKOVORIENTFOLK.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154931.png" group-title="BULGARIA",BG| TIANKOV ORIENT FOLK [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154931&extension=ts
+#EXTINF:-1 tvg-id="TLC.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154918.png" group-title="BULGARIA",BG| TLC [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154918&extension=ts
+#EXTINF:-1 tvg-id="BG|TRACESPORTSTARS.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154932.png" group-title="BULGARIA",BG| TRACE SPORT STARS [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154932&extension=ts
+#EXTINF:-1 tvg-id="BG|TRACESPORTSTARS.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154933.png" group-title="BULGARIA",BG| TRACE SPORT STARS HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154933&extension=ts
+#EXTINF:-1 tvg-id="BG|TRACEURBAN.bg" tvg-logo="http://103.176.90.154/picons/logos/BULGARIA/TRACEURBAN.png" group-title="BULGARIA",BG| TRACE URBAN FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2163046&extension=ts
+#EXTINF:-1 tvg-id="BG|TRAVELCHANNEL.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154919.png" group-title="BULGARIA",BG| TRAVEL CHANNEL [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154919&extension=ts
+#EXTINF:-1 tvg-id="BG|TRAVELCHANNEL.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154934.png" group-title="BULGARIA",BG| TRAVEL CHANNEL FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154934&extension=ts
+#EXTINF:-1 tvg-id="BG|TRAVELTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154935.png" group-title="BULGARIA",BG| TRAVEL TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154935&extension=ts
+#EXTINF:-1 tvg-id="BG|TRAVELTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154920.png" group-title="BULGARIA",BG| TRAVEL TV HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154920&extension=ts
+#EXTINF:-1 tvg-id="BG|TRAVELXP4K.bg" tvg-logo="http://picons.cmshulk.com/picons/97100.png" group-title="BULGARIA",BG| TRAVELXP 4K [4K]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2133268&extension=ts
+#EXTINF:-1 tvg-id="BG|TV999.bg" tvg-logo="http://103.176.90.154/picons/logos/BULGARIA/TV999.png" group-title="BULGARIA",BG| TV 999 HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2107566&extension=ts
+#EXTINF:-1 tvg-id="TVArt.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1512916.png" group-title="BULGARIA",BG| TV ART FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1512916&extension=ts
+#EXTINF:-1 tvg-id="BG|TVZAGORA.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1491966.png" group-title="BULGARIA",BG| TV ZAGORA [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1491966&extension=ts
+#EXTINF:-1 tvg-id="TV1.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154925.png" group-title="BULGARIA",BG| TV1 [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154925&extension=ts
+#EXTINF:-1 tvg-id="TV1.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154926.png" group-title="BULGARIA",BG| TV1 HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154926&extension=ts
+#EXTINF:-1 tvg-id="BG|TVNBULGARIA.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1491965.png" group-title="BULGARIA",BG| TVN BULGARIA [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1491965&extension=ts
+#EXTINF:-1 tvg-id="BG|TVSB.bg" tvg-logo="" group-title="BULGARIA",BG| TVSB HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2142744&extension=ts
+#EXTINF:-1 tvg-id="BG|TVT.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1758309.png" group-title="BULGARIA",BG| TVT FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1758309&extension=ts
+#EXTINF:-1 tvg-id="BG|V2BEATTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1446558.png" group-title="BULGARIA",BG| V2BEAT TV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1446558&extension=ts
+#EXTINF:-1 tvg-id="BG|VEVO'90S.bg" tvg-logo="http://103.176.90.118/picons/logos/vevo.png" group-title="BULGARIA",BG| VEVO '90S [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1898943&extension=ts
+#EXTINF:-1 tvg-id="BG|VEVO'80S.bg" tvg-logo="http://103.176.90.118/picons/logos/vevo.png" group-title="BULGARIA",BG| VEVO '80S [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1898944&extension=ts
+#EXTINF:-1 tvg-id="BG|VEVO'70S.bg" tvg-logo="http://103.176.90.118/picons/logos/vevo.png" group-title="BULGARIA",BG| VEVO '70S [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1898945&extension=ts
+#EXTINF:-1 tvg-id="BG|VEVO2K.bg" tvg-logo="http://103.176.90.118/picons/logos/vevo.png" group-title="BULGARIA",BG| VEVO 2K [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1898942&extension=ts
+#EXTINF:-1 tvg-id="BG|VEVOCOUNTRY.bg" tvg-logo="http://103.176.90.118/picons/logos/vevo.png" group-title="BULGARIA",BG| VEVO COUNTRY [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1898941&extension=ts
+#EXTINF:-1 tvg-id="BG|VEVOHIPHOP.bg" tvg-logo="http://103.176.90.118/picons/logos/vevo.png" group-title="BULGARIA",BG| VEVO HIP-HOP [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1898940&extension=ts
+#EXTINF:-1 tvg-id="BG|VEVOLATINO.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1902537.png" group-title="BULGARIA",BG| VEVO LATINO [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1902537&extension=ts
+#EXTINF:-1 tvg-id="BG|VEVOPOP.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1902536.png" group-title="BULGARIA",BG| VEVO POP [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1902536&extension=ts
+#EXTINF:-1 tvg-id="BG|VEVOR&B.bg" tvg-logo="http://103.176.90.118/picons/logos/vevo.png" group-title="BULGARIA",BG| VEVO R&B [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1898939&extension=ts
+#EXTINF:-1 tvg-id="BG|VEVOREGGAETON&TRAP.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1902535.png" group-title="BULGARIA",BG| VEVO REGGAETON & TRAP [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1902535&extension=ts
+#EXTINF:-1 tvg-id="BG|VIAMEDIATV.bg" tvg-logo="http://103.176.90.154/picons/logos/LOGOSNEW/VIAMEDIA.png" group-title="BULGARIA",BG| VIAMEDIA TV FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2129849&extension=ts
+#EXTINF:-1 tvg-id="ViasatExplore.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154938.png" group-title="BULGARIA",BG| VIASAT EXPLORER [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154938&extension=ts
+#EXTINF:-1 tvg-id="ViasatHistory.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154939.png" group-title="BULGARIA",BG| VIASAT HISTORY [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154939&extension=ts
+#EXTINF:-1 tvg-id="ViasatHistory.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154940.png" group-title="BULGARIA",BG| VIASAT HISTORY HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154940&extension=ts
+#EXTINF:-1 tvg-id="ViasatFilm.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154921.png" group-title="BULGARIA",BG| VIASAT KINO PREMIERE [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154921&extension=ts
+#EXTINF:-1 tvg-id="ViasatNature.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154941.png" group-title="BULGARIA",BG| VIASAT NATURE [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154941&extension=ts
+#EXTINF:-1 tvg-id="BG|VIASATTRUECRIME.bg" tvg-logo="" group-title="BULGARIA",BG| VIASAT TRUE CRIME  FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=2142182&extension=ts
+#EXTINF:-1 tvg-id="BG|VIVACOMARENA.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1985800.png" group-title="BULGARIA",BG| VIVACOM ARENA FHD [FHD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1985800&extension=ts
+#EXTINF:-1 tvg-id="BG|VTK.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154937.png" group-title="BULGARIA",BG| VTK [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154937&extension=ts
+#EXTINF:-1 tvg-id="BG|WILDTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154942.png" group-title="BULGARIA",BG| WILD TV HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154942&extension=ts
+#EXTINF:-1 tvg-id="BG|WNESSTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154943.png" group-title="BULGARIA",BG| WNESSTV [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154943&extension=ts
+#EXTINF:-1 tvg-id="BG|WNESSTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/154944.png" group-title="BULGARIA",BG| WNESSTV HD [HD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=154944&extension=ts
+#EXTINF:-1 tvg-id="######BULGARIAⱽᴵᴾᴿᴬᵂ######.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862377.png" group-title="BULGARIA",###### BULGARIA ⱽᴵᴾ ᴿᴬᵂ ###### [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862377&extension=ts
+#EXTINF:-1 tvg-id="24Kitchen.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862376.png" group-title="BULGARIA",BG| 24 KITCHEN ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862376&extension=ts
+#EXTINF:-1 tvg-id="BG|ACTIONBOXⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862375.png" group-title="BULGARIA",BG| ACTION BOX ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862375&extension=ts
+#EXTINF:-1 tvg-id="AgroTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862374.png" group-title="BULGARIA",BG| AGRO TV ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862374&extension=ts
+#EXTINF:-1 tvg-id="BG|BALKANIKATVⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862373.png" group-title="BULGARIA",BG| BALKANIKA TV ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862373&extension=ts
+#EXTINF:-1 tvg-id="BG|BG+ⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862372.png" group-title="BULGARIA",BG| BG + ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862372&extension=ts
+#EXTINF:-1 tvg-id="BG|BLOOMBERGTVBULGARIAⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862371.png" group-title="BULGARIA",BG| BLOOMBERG TV BULGARIA ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862371&extension=ts
+#EXTINF:-1 tvg-id="BNT1.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862370.png" group-title="BULGARIA",BG| BNT 1 ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862370&extension=ts
+#EXTINF:-1 tvg-id="BNT2.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862369.png" group-title="BULGARIA",BG| BNT 2 ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862369&extension=ts
+#EXTINF:-1 tvg-id="BNT3.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862368.png" group-title="BULGARIA",BG| BNT 3 ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862368&extension=ts
+#EXTINF:-1 tvg-id="BNT4.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862367.png" group-title="BULGARIA",BG| BNT 4 ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862367&extension=ts
+#EXTINF:-1 tvg-id="BG|BTKTVⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862366.png" group-title="BULGARIA",BG| BTK TV ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862366&extension=ts
+#EXTINF:-1 tvg-id="BTVAction.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862365.png" group-title="BULGARIA",BG| BTV ACTION ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862365&extension=ts
+#EXTINF:-1 tvg-id="BTVCinema.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862364.png" group-title="BULGARIA",BG| BTV CINEMA ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862364&extension=ts
+#EXTINF:-1 tvg-id="BTVComedy.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862363.png" group-title="BULGARIA",BG| BTV COMEDY ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862363&extension=ts
+#EXTINF:-1 tvg-id="BTVStory.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862362.png" group-title="BULGARIA",BG| BTV STORY ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862362&extension=ts
+#EXTINF:-1 tvg-id="BTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862361.png" group-title="BULGARIA",BG| BTV ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862361&extension=ts
+#EXTINF:-1 tvg-id="BulgariaOnAir.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862360.png" group-title="BULGARIA",BG| BULGARIA ON AIR ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862360&extension=ts
+#EXTINF:-1 tvg-id="CartoonNetwork.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862359.png" group-title="BULGARIA",BG| CARTOON NETWORK ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862359&extension=ts
+#EXTINF:-1 tvg-id="BG|CINEBOXⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862358.png" group-title="BULGARIA",BG| CINEBOX ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862358&extension=ts
+#EXTINF:-1 tvg-id="BG|CITYTVⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862357.png" group-title="BULGARIA",BG| CITY TV ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862357&extension=ts
+#EXTINF:-1 tvg-id="BG|CODEFASHIONⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862356.png" group-title="BULGARIA",BG| CODE FASHION ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862356&extension=ts
+#EXTINF:-1 tvg-id="BG|CODEHEALTHⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862355.png" group-title="BULGARIA",BG| CODE HEALTH ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862355&extension=ts
+#EXTINF:-1 tvg-id="BG|COMEDYBOXⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862354.png" group-title="BULGARIA",BG| COMEDYBOX ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862354&extension=ts
+#EXTINF:-1 tvg-id="Diema.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862353.png" group-title="BULGARIA",BG| DIEMA FAMILY ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862353&extension=ts
+#EXTINF:-1 tvg-id="DiemaSport.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862352.png" group-title="BULGARIA",BG| DIEMA SPORT 1 ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862352&extension=ts
+#EXTINF:-1 tvg-id="DiemaSport2.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862351.png" group-title="BULGARIA",BG| DIEMA SPORT 2 ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862351&extension=ts
+#EXTINF:-1 tvg-id="DiemaSport3.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862350.png" group-title="BULGARIA",BG| DIEMA SPORT 3 ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862350&extension=ts
+#EXTINF:-1 tvg-id="Diema.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862349.png" group-title="BULGARIA",BG| DIEMA ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862349&extension=ts
+#EXTINF:-1 tvg-id="BG|DOCUBOXⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862348.png" group-title="BULGARIA",BG| DOCUBOX ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862348&extension=ts
+#EXTINF:-1 tvg-id="BG|DSTVⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862347.png" group-title="BULGARIA",BG| DSTV ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862347&extension=ts
+#EXTINF:-1 tvg-id="BG|EKIDSⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862346.png" group-title="BULGARIA",BG| EKIDS ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862346&extension=ts
+#EXTINF:-1 tvg-id="EuronewsEnglish" tvg-logo="http://103.176.90.154/picons/logos/logos/1862345.png" group-title="BULGARIA",BG| EURONEWS ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862345&extension=ts
+#EXTINF:-1 tvg-id="BG|EVROKOMⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862344.png" group-title="BULGARIA",BG| EVROKOM ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862344&extension=ts
+#EXTINF:-1 tvg-id="BG|FENFOLKⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862343.png" group-title="BULGARIA",BG| FEN FOLK ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862343&extension=ts
+#EXTINF:-1 tvg-id="BG|FENⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862342.png" group-title="BULGARIA",BG| FEN ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862342&extension=ts
+#EXTINF:-1 tvg-id="Filmbox.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862341.png" group-title="BULGARIA",BG| FILMBOX ARTHOUSE ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862341&extension=ts
+#EXTINF:-1 tvg-id="Filmbox.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862340.png" group-title="BULGARIA",BG| FILMBOX EXTRA ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862340&extension=ts
+#EXTINF:-1 tvg-id="Filmbox.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862339.png" group-title="BULGARIA",BG| FILMBOX STARS ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862339&extension=ts
+#EXTINF:-1 tvg-id="Filmbox.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862338.png" group-title="BULGARIA",BG| FILMBOX ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862338&extension=ts
+#EXTINF:-1 tvg-id="BG|KANAL3ⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862337.png" group-title="BULGARIA",BG| KANAL 3 ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862337&extension=ts
+#EXTINF:-1 tvg-id="KinoNova.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862336.png" group-title="BULGARIA",BG| KINO NOVA ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862336&extension=ts
+#EXTINF:-1 tvg-id="BG|MAGICTVⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862335.png" group-title="BULGARIA",BG| MAGIC TV ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862335&extension=ts
+#EXTINF:-1 tvg-id="BG|MAXSPORT1ⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862334.png" group-title="BULGARIA",BG| MAX SPORT 1 ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862334&extension=ts
+#EXTINF:-1 tvg-id="BG|MAXSPORT2ⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862333.png" group-title="BULGARIA",BG| MAX SPORT 2 ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862333&extension=ts
+#EXTINF:-1 tvg-id="BG|MAXSPORT3ⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862332.png" group-title="BULGARIA",BG| MAX SPORT 3 ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862332&extension=ts
+#EXTINF:-1 tvg-id="BG|MAXSPORT4ⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862331.png" group-title="BULGARIA",BG| MAX SPORT 4 ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862331&extension=ts
+#EXTINF:-1 tvg-id="Nickelodeon.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862330.png" group-title="BULGARIA",BG| NICKELODEON ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862330&extension=ts
+#EXTINF:-1 tvg-id="BG|NICKJR.ⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862329.png" group-title="BULGARIA",BG| NICK JR. ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862329&extension=ts
+#EXTINF:-1 tvg-id="NovaNews.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862328.png" group-title="BULGARIA",BG| NOVA NEWS ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862328&extension=ts
+#EXTINF:-1 tvg-id="NovaSport.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862327.png" group-title="BULGARIA",BG| NOVA SPORT ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862327&extension=ts
+#EXTINF:-1 tvg-id="NovaTV.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862326.png" group-title="BULGARIA",BG| NOVA ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862326&extension=ts
+#EXTINF:-1 tvg-id="BG|PLANETAFOLKⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862325.png" group-title="BULGARIA",BG| PLANETA FOLK ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862325&extension=ts
+#EXTINF:-1 tvg-id="BG|PLANETAⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862324.png" group-title="BULGARIA",BG| PLANETA ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862324&extension=ts
+#EXTINF:-1 tvg-id="Ring.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862323.png" group-title="BULGARIA",BG| RING ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862323&extension=ts
+#EXTINF:-1 tvg-id="BG|RODINATVⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862322.png" group-title="BULGARIA",BG| RODINA TV ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862322&extension=ts
+#EXTINF:-1 tvg-id="TheVoice.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862321.png" group-title="BULGARIA",BG| THE VOICE ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862321&extension=ts
+#EXTINF:-1 tvg-id="BG|TIANKOVFOLKⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862320.png" group-title="BULGARIA",BG| TIANKOV FOLK ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862320&extension=ts
+#EXTINF:-1 tvg-id="BG|TIANKOVORIENTFOLKⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862319.png" group-title="BULGARIA",BG| TIANKOV ORIENT FOLK ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862319&extension=ts
+#EXTINF:-1 tvg-id="BG|TRAVELTVⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862318.png" group-title="BULGARIA",BG| TRAVEL TV ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862318&extension=ts
+#EXTINF:-1 tvg-id="BG|TV1ⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862317.png" group-title="BULGARIA",BG| TV 1 ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862317&extension=ts
+#EXTINF:-1 tvg-id="BG|TV7/8ⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862316.png" group-title="BULGARIA",BG| TV 7/8 ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862316&extension=ts
+#EXTINF:-1 tvg-id="BG|VIASATEXPLOREⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862315.png" group-title="BULGARIA",BG| VIASAT EXPLORE ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862315&extension=ts
+#EXTINF:-1 tvg-id="ViasatHistory.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862314.png" group-title="BULGARIA",BG| VIASAT HISTORY ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862314&extension=ts
+#EXTINF:-1 tvg-id="ViasatNature.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862313.png" group-title="BULGARIA",BG| VIASAT NATURE ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862313&extension=ts
+#EXTINF:-1 tvg-id="BG|VTKⱽᴵᴾᴿᴬᵂ.bg" tvg-logo="http://103.176.90.154/picons/logos/logos/1862312.png" group-title="BULGARIA",BG| VTK ⱽᴵᴾ ᴿᴬᵂ [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1862312&extension=ts
+#EXTINF:-1 tvg-id="BG|LOVENATURE4K.bg" tvg-logo="" group-title="BULGARIA",BG|  LOVE NATURE 4K [4K]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1904740&extension=ts
+#EXTINF:-1 tvg-id="BG|XITEROCKXMETAL.bg" tvg-logo="http://103.176.90.154/picons/logos/USA/1895144.png" group-title="BULGARIA",BG| XITE ROCK X METAL [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1904739&extension=ts
+#EXTINF:-1 tvg-id="BG|XITERAPGAME.bg" tvg-logo="http://103.176.90.154/picons/logos/USA/1895144.png" group-title="BULGARIA",BG| XITE RAP GAME [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1904738&extension=ts
+#EXTINF:-1 tvg-id="BG|XITER&BFEELS.bg" tvg-logo="http://103.176.90.154/picons/logos/USA/1895144.png" group-title="BULGARIA",BG| XITE R&B FEELS [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1904737&extension=ts
+#EXTINF:-1 tvg-id="BG|XITER&BCLASSICJAMS.bg" tvg-logo="http://103.176.90.154/picons/logos/USA/1895144.png" group-title="BULGARIA",BG| XITE R&B CLASSIC JAMS [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1904736&extension=ts
+#EXTINF:-1 tvg-id="BG|XITENUEVOLATINO.bg" tvg-logo="http://103.176.90.154/picons/logos/USA/1895144.png" group-title="BULGARIA",BG| XITE NUEVO LATINO [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1904735&extension=ts
+#EXTINF:-1 tvg-id="BG|XITEHITS.bg" tvg-logo="http://103.176.90.154/picons/logos/USA/1895144.png" group-title="BULGARIA",BG| XITE HITS [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1904734&extension=ts
+#EXTINF:-1 tvg-id="BG|XITEHIPHOPEVOLUTION.bg" tvg-logo="http://103.176.90.154/picons/logos/USA/1895144.png" group-title="BULGARIA",BG| XITE HIP-HOP EVOLUTION [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1904733&extension=ts
+#EXTINF:-1 tvg-id="BG|XITEGOSPEL.bg" tvg-logo="http://103.176.90.154/picons/logos/USA/1895144.png" group-title="BULGARIA",BG| XITE GOSPEL [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1904732&extension=ts
+#EXTINF:-1 tvg-id="BG|XITECOUNTRYTODAY.bg" tvg-logo="http://103.176.90.154/picons/logos/USA/1895144.png" group-title="BULGARIA",BG| XITE COUNTRY TODAY [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1904731&extension=ts
+#EXTINF:-1 tvg-id="BG|XITECLASSICCOUNTRY.bg" tvg-logo="http://103.176.90.154/picons/logos/USA/1895144.png" group-title="BULGARIA",BG| XITE CLASSIC COUNTRY [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1904730&extension=ts
+#EXTINF:-1 tvg-id="BG|XITECHRISTIANHITS.bg" tvg-logo="http://103.176.90.154/picons/logos/USA/1895144.png" group-title="BULGARIA",BG| XITE CHRISTIAN HITS [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1904729&extension=ts
+#EXTINF:-1 tvg-id="BG|XITECELEBRATES.bg" tvg-logo="http://103.176.90.154/picons/logos/USA/1895144.png" group-title="BULGARIA",BG| XITE CELEBRATES [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1904728&extension=ts
+#EXTINF:-1 tvg-id="BG|XITE90STHROWBACK.bg" tvg-logo="http://103.176.90.154/picons/logos/USA/1895144.png" group-title="BULGARIA",BG| XITE 90S THROWBACK [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1904727&extension=ts
+#EXTINF:-1 tvg-id="BG|XITE80SFLASHBACK.bg" tvg-logo="http://103.176.90.154/picons/logos/USA/1895144.png" group-title="BULGARIA",BG| XITE 80S FLASHBACK [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1904726&extension=ts
+#EXTINF:-1 tvg-id="BG|XITE60S&70SGROOVE.bg" tvg-logo="http://103.176.90.154/picons/logos/USA/1895144.png" group-title="BULGARIA",BG| XITE 60S & 70S GROOVE [SD]
+http://trxx.in:80/play/live.php?mac=00:1A:79:6C:35:D9&stream=1904725&extension=ts
