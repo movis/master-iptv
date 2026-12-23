@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/logos/765914.png" group-title="Live",##### BULGARIA #####
+http://noura4k.com:80/play/live.php?mac=00:1A:79:00:14:45&stream=765914&extension=ts&play_token=z0ZbTYHPBs
 #EXTINF:-1 tvg-logo="http://epg.cloudns.org/tv/logos/tv999.png" group-title="Live",BG -  TV 999 FHD
 http://noura4k.com:80/play/live.php?mac=00:1A:79:00:14:45&stream=1194381&extension=ts&play_token=u1ELr7WpJi
 #EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/logos/1203684.png" group-title="Live",BG -  SOUL & PEPPER FHD
@@ -7,8 +9,6 @@ http://noura4k.com:80/play/live.php?mac=00:1A:79:00:14:45&stream=1203684&extensi
 http://noura4k.com:80/play/live.php?mac=00:1A:79:00:14:45&stream=263346&extension=ts&play_token=egJVyAPP8z
 #EXTINF:-1 tvg-logo="http://epg.cloudns.org/tv/logos/bnt1.png" group-title="Live",BG - BNT 1 UHD
 http://noura4k.com:80/play/live.php?mac=00:1A:79:00:14:45&stream=263368&extension=ts&play_token=E5f3DHAWGP
-#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/logos/765914.png" group-title="Live",##### BULGARIA #####
-http://noura4k.com:80/play/live.php?mac=00:1A:79:00:14:45&stream=765914&extension=ts&play_token=z0ZbTYHPBs
 #EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/logos/263357.png" group-title="Live",BG - BALKANIKA MUSIC
 http://noura4k.com:80/play/live.php?mac=00:1A:79:00:14:45&stream=263357&extension=ts&play_token=FH4Zba3ckN
 #EXTINF:-1 tvg-logo="http://epg.cloudns.org/tv/logos/bnt1.png" group-title="Live",BG - BNT 1
